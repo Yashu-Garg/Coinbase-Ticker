@@ -1,0 +1,7 @@
+{
+  "symbols": ["BTC-USD", "ETH-USD", "SOL-USD"],
+  "window_durations_secs": [300, 3600],
+  "output_dir": "logs",
+  "output_file": "expected_stats.csv",
+  "replay_path": "testdata/replay_feed.jsonl"
+}

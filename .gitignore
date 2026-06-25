@@ -1,0 +1,11 @@
+build/
+build-test/
+build-asan/
+*.o
+*.obj
+*.csv
+!testdata/expected_stats.csv
+logs/*
+!logs/.gitkeep
+.cache/
+compile_commands.json

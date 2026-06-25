@@ -1,0 +1,9 @@
+{
+  "symbols": ["BTC-USD", "ETH-USD", "SOL-USD"],
+  "window_durations_secs": [300, 3600],
+  "output_dir": "logs",
+  "output_file": "ticker_stats.csv",
+  "replay_path": null,
+  "ws_host": "ws-feed.exchange.coinbase.com",
+  "ws_port": "443"
+}

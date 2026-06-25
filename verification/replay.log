@@ -1,0 +1,4 @@
+Config: symbols=[BTC-USD,ETH-USD,SOL-USD] windows=[300,3600]s output=../logs/expected_stats.csv mode=replay
+Replay mode: reading ../testdata/replay_feed.jsonl
+Replay complete: 2122 messages read, 0 parse errors, 0 log records dropped.
+Output written to ../logs/expected_stats.csv

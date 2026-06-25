@@ -1,0 +1,253 @@
+UpdateCTestConfiguration  from :build/DartConfiguration.tcl
+Parse Config file:build/DartConfiguration.tcl
+Test project build
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+      Start  1: message parser full payload
+
+1: Test command: build/tests/ticker_tests "message parser full payload"
+1: Working Directory: build/tests
+1: Test timeout computed to be: 1500
+1: Filters: "message parser full payload"
+1: Randomness seeded to: 2883880314
+1: ===============================================================================
+1: All tests passed (5 assertions in 1 test case)
+1: 
+ 1/20 Test  #1: message parser full payload ...............   Passed    0.00 sec
+test 2
+      Start  2: monotonic range eviction
+
+2: Test command: build/tests/ticker_tests "monotonic range eviction"
+2: Working Directory: build/tests
+2: Test timeout computed to be: 1500
+2: Filters: "monotonic range eviction"
+2: Randomness seeded to: 3931458650
+2: ===============================================================================
+2: All tests passed (2 assertions in 1 test case)
+2: 
+ 2/20 Test  #2: monotonic range eviction ..................   Passed    0.00 sec
+test 3
+      Start  3: median duplicates and parity
+
+3: Test command: build/tests/ticker_tests "median duplicates and parity"
+3: Working Directory: build/tests
+3: Test timeout computed to be: 1500
+3: Filters: "median duplicates and parity"
+3: Randomness seeded to: 2915609103
+3: ===============================================================================
+3: All tests passed (5 assertions in 1 test case)
+3: 
+ 3/20 Test  #3: median duplicates and parity ..............   Passed    0.00 sec
+test 4
+      Start  4: sliding window five minute checkpoint
+
+4: Test command: build/tests/ticker_tests "sliding window five minute checkpoint"
+4: Working Directory: build/tests
+4: Test timeout computed to be: 1500
+4: Filters: "sliding window five minute checkpoint"
+4: Randomness seeded to: 1289897418
+4: ===============================================================================
+4: All tests passed (12 assertions in 1 test case)
+4: 
+ 4/20 Test  #4: sliding window five minute checkpoint .....   Passed    0.00 sec
+test 5
+      Start  5: spsc queue fifo under load
+
+5: Test command: build/tests/ticker_tests "spsc queue fifo under load"
+5: Working Directory: build/tests
+5: Test timeout computed to be: 1500
+5: Filters: "spsc queue fifo under load"
+5: Randomness seeded to: 2847043189
+5: ===============================================================================
+5: All tests passed (100001 assertions in 1 test case)
+5: 
+ 5/20 Test  #5: spsc queue fifo under load ................   Passed    0.01 sec
+test 6
+      Start  6: message parser skips non ticker
+
+6: Test command: build/tests/ticker_tests "message parser skips non ticker"
+6: Working Directory: build/tests
+6: Test timeout computed to be: 1500
+6: Filters: "message parser skips non ticker"
+6: Randomness seeded to: 1845816331
+6: ===============================================================================
+6: All tests passed (4 assertions in 1 test case)
+6: 
+ 6/20 Test  #6: message parser skips non ticker ...........   Passed    0.00 sec
+test 7
+      Start  7: sliding window symbol isolation
+
+7: Test command: build/tests/ticker_tests "sliding window symbol isolation"
+7: Working Directory: build/tests
+7: Test timeout computed to be: 1500
+7: Filters: "sliding window symbol isolation"
+7: Randomness seeded to: 3606302569
+7: ===============================================================================
+7: All tests passed (6 assertions in 1 test case)
+7: 
+ 7/20 Test  #7: sliding window symbol isolation ...........   Passed    0.00 sec
+test 8
+      Start  8: settings replay profile
+
+8: Test command: build/tests/ticker_tests "settings replay profile"
+8: Working Directory: build/tests
+8: Test timeout computed to be: 1500
+8: Filters: "settings replay profile"
+8: Randomness seeded to: 865343304
+8: ===============================================================================
+8: All tests passed (4 assertions in 1 test case)
+8: 
+ 8/20 Test  #8: settings replay profile ...................   Passed    0.00 sec
+test 9
+      Start  9: price parse round trip
+
+9: Test command: build/tests/ticker_tests "price parse round trip"
+9: Working Directory: build/tests
+9: Test timeout computed to be: 1500
+9: Filters: "price parse round trip"
+9: Randomness seeded to: 1855808709
+9: ===============================================================================
+9: All tests passed (4 assertions in 1 test case)
+9: 
+ 9/20 Test  #9: price parse round trip ....................   Passed    0.00 sec
+test 10
+      Start 10: sliding window multi duration
+
+10: Test command: build/tests/ticker_tests "sliding window multi duration"
+10: Working Directory: build/tests
+10: Test timeout computed to be: 1500
+10: Filters: "sliding window multi duration"
+10: Randomness seeded to: 1641979457
+10: ===============================================================================
+10: All tests passed (6 assertions in 1 test case)
+10: 
+10/20 Test #10: sliding window multi duration .............   Passed    0.00 sec
+test 11
+      Start 11: settings live profile
+
+11: Test command: build/tests/ticker_tests "settings live profile"
+11: Working Directory: build/tests
+11: Test timeout computed to be: 1500
+11: Filters: "settings live profile"
+11: Randomness seeded to: 851033666
+11: ===============================================================================
+11: All tests passed (6 assertions in 1 test case)
+11: 
+11/20 Test #11: settings live profile .....................   Passed    0.00 sec
+test 12
+      Start 12: sliding window boundary eviction
+
+12: Test command: build/tests/ticker_tests "sliding window boundary eviction"
+12: Working Directory: build/tests
+12: Test timeout computed to be: 1500
+12: Filters: "sliding window boundary eviction"
+12: Randomness seeded to: 3148070036
+12: ===============================================================================
+12: All tests passed (3 assertions in 1 test case)
+12: 
+12/20 Test #12: sliding window boundary eviction ..........   Passed    0.00 sec
+test 13
+      Start 13: sliding window naive oracle
+
+13: Test command: build/tests/ticker_tests "sliding window naive oracle"
+13: Working Directory: build/tests
+13: Test timeout computed to be: 1500
+13: Filters: "sliding window naive oracle"
+13: Randomness seeded to: 3066634826
+13: ===============================================================================
+13: All tests passed (1125 assertions in 1 test case)
+13: 
+13/20 Test #13: sliding window naive oracle ...............   Passed    0.00 sec
+test 14
+      Start 14: time parse round trip
+
+14: Test command: build/tests/ticker_tests "time parse round trip"
+14: Working Directory: build/tests
+14: Test timeout computed to be: 1500
+14: Filters: "time parse round trip"
+14: Randomness seeded to: 114631011
+14: ===============================================================================
+14: All tests passed (3 assertions in 1 test case)
+14: 
+14/20 Test #14: time parse round trip .....................   Passed    0.00 sec
+test 15
+      Start 15: sliding window time eviction
+
+15: Test command: build/tests/ticker_tests "sliding window time eviction"
+15: Working Directory: build/tests
+15: Test timeout computed to be: 1500
+15: Filters: "sliding window time eviction"
+15: Randomness seeded to: 219001031
+15: ===============================================================================
+15: All tests passed (2 assertions in 1 test case)
+15: 
+15/20 Test #15: sliding window time eviction ..............   Passed    0.00 sec
+test 16
+      Start 16: median large dataset
+
+16: Test command: build/tests/ticker_tests "median large dataset"
+16: Working Directory: build/tests
+16: Test timeout computed to be: 1500
+16: Filters: "median large dataset"
+16: Randomness seeded to: 2995325245
+16: ===============================================================================
+16: All tests passed (2 assertions in 1 test case)
+16: 
+16/20 Test #16: median large dataset ......................   Passed    0.00 sec
+test 17
+      Start 17: running mean exact under erase
+
+17: Test command: build/tests/ticker_tests "running mean exact under erase"
+17: Working Directory: build/tests
+17: Test timeout computed to be: 1500
+17: Filters: "running mean exact under erase"
+17: Randomness seeded to: 712027056
+17: ===============================================================================
+17: All tests passed (4 assertions in 1 test case)
+17: 
+17/20 Test #17: running mean exact under erase ............   Passed    0.00 sec
+test 18
+      Start 18: message parser rejects malformed fields
+
+18: Test command: build/tests/ticker_tests "message parser rejects malformed fields"
+18: Working Directory: build/tests
+18: Test timeout computed to be: 1500
+18: Filters: "message parser rejects malformed fields"
+18: Randomness seeded to: 1821214253
+18: ===============================================================================
+18: All tests passed (2 assertions in 1 test case)
+18: 
+18/20 Test #18: message parser rejects malformed fields ...   Passed    0.00 sec
+test 19
+      Start 19: sliding window duration divergence
+
+19: Test command: build/tests/ticker_tests "sliding window duration divergence"
+19: Working Directory: build/tests
+19: Test timeout computed to be: 1500
+19: Filters: "sliding window duration divergence"
+19: Randomness seeded to: 1628321504
+19: ===============================================================================
+19: All tests passed (4 assertions in 1 test case)
+19: 
+19/20 Test #19: sliding window duration divergence ........   Passed    0.00 sec
+test 20
+      Start 20: monotonic range price patterns
+
+20: Test command: build/tests/ticker_tests "monotonic range price patterns"
+20: Working Directory: build/tests
+20: Test timeout computed to be: 1500
+20: Filters: "monotonic range price patterns"
+20: Randomness seeded to: 2779265644
+20: ===============================================================================
+20: All tests passed (6 assertions in 1 test case)
+20: 
+20/20 Test #20: monotonic range price patterns ............   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 20
+
+Total Test time (real) =   0.05 sec
